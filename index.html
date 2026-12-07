@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickBite – Smart Café & Food Ordering Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1 class="site-title">QuickBite</h1>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="nav-link" href="#menu">Menu</a>
+      <a class="nav-link" href="#combos">Combos</a>
+      <a class="nav-link" href="#order">Order</a>
+    </nav>
+  </header>
+
+  <img
+  class="banner"
+  src="banner.jpeg"
+  alt="Illustration of a latte, an iced coffee and a croissant on a wooden café table"
+>
+
+  <main>
+
+    <section id="menu" class="section">
+      <h2>Our Menu</h2>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn" type="button" data-category="All">All</button>
+        <button class="filter-btn" type="button" data-category="Coffee">Coffee</button>
+        <button class="filter-btn" type="button" data-category="Snacks">Snacks</button>
+        <button class="filter-btn" type="button" data-category="Meals">Meals</button>
+      </div>
+
+      <p id="loading" class="status-message" hidden>Loading menu…</p>
+      <p id="menu-error" class="error-message" hidden></p>
+
+      <div id="menu-grid" class="menu-grid">
+        <!-- Sample cards: JS will replace these in Phase 3 -->
+        <article class="menu-card">
+          <h3 class="card-title">Cold Brew Espresso</h3>
+          <p class="card-category">Coffee</p>
+          <p class="card-price">₹140</p>
+          <p class="card-status available">Available</p>
+        </article>
+
+        <article class="menu-card">
+          <h3 class="card-title">Veg Sandwich</h3>
+          <p class="card-category">Snacks</p>
+          <p class="card-price">₹90</p>
+          <p class="card-status unavailable">Sold out</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="combos" class="section">
+      <h2>Combo Pricing</h2>
+      <table class="combo-table">
+        <caption>Save more when you pair a drink with a bite</caption>
+        <thead>
+          <tr>
+            <th scope="col">Combo</th>
+            <th scope="col">Includes</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Morning Starter</th>
+            <td>Filter Coffee + Veg Puff</td>
+            <td>₹120</td>
+          </tr>
+          <tr>
+            <th scope="row">Lunch Break</th>
+            <td>Veg Sandwich + Cold Brew</td>
+            <td>₹210</td>
+          </tr>
+          <tr>
+            <th scope="row">Full Meal Deal</th>
+            <td>Rice Bowl + Fries + Iced Tea</td>
+            <td>₹320</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="order" class="section">
+      <h2>Place a Pickup Order</h2>
+
+      <form id="order-form" class="order-form" novalidate>
+        <div class="form-group">
+          <label for="customer-name">Customer Name</label>
+          <input type="text" id="customer-name" name="customerName" autocomplete="name">
+          <p class="error-message" id="name-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="item-select">Item</label>
+          <select id="item-select" name="item">
+            <option value="">Select an item</option>
+          </select>
+          <p class="error-message" id="item-error" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" name="quantity" min="1" step="1" value="1">
+          <p class="error-message" id="quantity-error" aria-live="polite"></p>
+        </div>
+
+        <p class="bill-estimate">Estimated total: <output id="bill-total">₹0</output></p>
+
+        <button type="submit" class="btn">Place Order</button>
+      </form>
+
+      <div class="recent-orders">
+        <h3>Recent Orders</h3>
+        <ul id="orders-list"></ul>
+        <button type="button" id="clear-orders" class="btn btn-secondary">Clear Orders</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 QuickBite. Fresh coffee, fast pickup.</p>
+  </footer>
+
+</body>
+</html>

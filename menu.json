@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Cold Brew Espresso",
+    "category": "Coffee",
+    "price": 140,
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Caramel Cappuccino",
+    "category": "Coffee",
+    "price": 180,
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Crispy Cheese Nachos",
+    "category": "Snacks",
+    "price": 160,
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Peri-Peri Fries",
+    "category": "Snacks",
+    "price": 120,
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Grilled Paneer Wrap",
+    "category": "Meals",
+    "price": 220,
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Hazelnut Latte",
+    "category": "Coffee",
+    "price": 170,
+    "available": false
+  },
+  {
+    "id": 7,
+    "name": "Veg Club Sandwich",
+    "category": "Snacks",
+    "price": 130,
+    "available": true
+  },
+  {
+    "id": 8,
+    "name": "Creamy Pasta Alfredo",
+    "category": "Meals",
+    "price": 240,
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "Paneer Rice Bowl",
+    "category": "Meals",
+    "price": 210,
+    "available": false
+  }
+]
